@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "EmployeeManagementSystem_v2", "EmployeeManagementSystem_v2", "{0A8DA9D4-CD68-6D77-59CB-9D44DFF0D990}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EmployeeManagementSystem", "EmployeeManagementSystem_v2\EmployeeManagementSystem.csproj", "{AACF68F6-5673-2B9D-C3DF-14C6E9256C06}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AACF68F6-5673-2B9D-C3DF-14C6E9256C06}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AACF68F6-5673-2B9D-C3DF-14C6E9256C06}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AACF68F6-5673-2B9D-C3DF-14C6E9256C06}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AACF68F6-5673-2B9D-C3DF-14C6E9256C06}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{AACF68F6-5673-2B9D-C3DF-14C6E9256C06} = {0A8DA9D4-CD68-6D77-59CB-9D44DFF0D990}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F558D8FF-0E1B-4A4C-872F-16124CC22361}
+	EndGlobalSection
+EndGlobal

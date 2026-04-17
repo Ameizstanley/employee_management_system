@@ -1,0 +1,15 @@
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\bin\Debug\net8.0\EmployeeManagementSystem.exe
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\bin\Debug\net8.0\EmployeeManagementSystem.deps.json
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\bin\Debug\net8.0\EmployeeManagementSystem.runtimeconfig.json
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\bin\Debug\net8.0\EmployeeManagementSystem.dll
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\bin\Debug\net8.0\EmployeeManagementSystem.pdb
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\EmployeeManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\EmployeeManagementSystem.AssemblyInfoInputs.cache
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\EmployeeManagementSystem.AssemblyInfo.cs
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\EmployeeManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\EmployeeManagementSystem.sourcelink.json
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\EmployeeManagementSystem.dll
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\refint\EmployeeManagementSystem.dll
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\EmployeeManagementSystem.pdb
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\EmployeeManagementSystem.genruntimeconfig.cache
+C:\Users\owerr\OneDrive\Documents\employee_management_system\EmployeeManagementSystem_v2\obj\Debug\net8.0\ref\EmployeeManagementSystem.dll
